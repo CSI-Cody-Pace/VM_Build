@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "appportal-sandbox": {
+      "url": "https://appportal-sandbox.csiltd.co.uk/api/mcp",
+      "headers": {
+        "Authorization": "Bearer YBAMgMbWDJigcl7WpWLNT4dbeZekAGPpi5YBDO8wC9s"
+      }
+    }
+  }
+}
